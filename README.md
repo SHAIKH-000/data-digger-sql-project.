@@ -170,7 +170,7 @@ data-digger-sql-project/
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+** Name  SHAIKH AYAN **
+GitHub: [SHAIKH-000](https://github.com/your-username)
 
 ⭐ If you liked this project, give it a star!
