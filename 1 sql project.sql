@@ -152,12 +152,13 @@ VALUES
 
 SELECT * FROM OrderDetails;
 
-SELECT SUM(SubTotal) AS TotalRevenue FROM OrderDetails;
+SELECT SUM(SubTotal) FROM OrderDetails;
 
-SELECT ProductID, SUM(Quantity) AS TotalOrdered
+SELECT ProductID, SUM(Quantity)
 FROM OrderDetails
 GROUP BY ProductID
-ORDER BY TotalOrdered DESC LIMIT 3;
+ORDER BY SUM(Quantity) DESC
+LIMIT 3;
 
 SELECT COUNT(*) AS TimesSold
 FROM OrderDetails WHERE ProductID = 1;
